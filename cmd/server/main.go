@@ -13,6 +13,7 @@ func main() {
 
 	defaultHandler := handler.DefaultHandler{}
 	mux.Handle("/", &defaultHandler)
+	// mux.Handle("/", http.NotFoundHandler())
 
 	userHandler := handler.NewUserHandler()
 	mux.HandleFunc("/user", userHandler.GetAllUser)
